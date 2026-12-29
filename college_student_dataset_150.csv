@@ -1,0 +1,151 @@
+Student_ID,Student_Name,Department,Year,Gender,Attendance_Percent,Study_Hours_Per_Week,Python_Marks,DBMS_Marks,Statistics_Marks,Communication_Score,Aptitude_Score,Coding_Problems_Solved,Projects_Completed,Internship_Completed,Placement_Status
+STU001,Aarav Sharma,CSE,4,Male,100.0,13.9,78.0,100.0,65.6,84.2,78.2,63,4,Yes,Shortlisted
+STU002,Diya Gupta,IT,2,Female,86.0,12.9,84.0,46.6,53.8,73.5,45.4,48,2,No,Not Applicable
+STU003,Kabir Mishra,ECE,3,Female,81.5,10.0,81.8,70.0,77.2,74.8,47.0,19,1,No,Not Applicable
+STU004,Meera Das,ECE,2,Female,64.2,2.3,71.8,60.4,78.5,63.7,61.8,48,2,No,Not Applicable
+STU005,Ishaan Khan,ECE,3,Male,74.9,13.6,87.7,86.7,50.0,69.8,24.0,42,2,Yes,Not Applicable
+STU006,Ananya Singh,EEE,2,Female,57.2,4.5,49.3,74.9,48.7,64.2,64.0,0,0,No,Not Applicable
+STU007,Rohan Iyer,AIML,4,Male,98.5,6.8,84.6,82.2,63.3,91.6,64.6,31,4,No,Shortlisted
+STU008,Sana Rao,CSE,3,Female,75.9,9.8,62.1,50.8,69.7,47.0,63.8,17,0,Yes,Not Applicable
+STU009,Arjun Chowdhury,IT,2,Female,89.5,14.5,79.1,75.8,61.2,93.7,56.7,30,3,No,Not Applicable
+STU010,Ira Patel,CSE,4,Male,71.8,4.4,27.2,,47.0,55.0,59.5,10,1,No,Needs Preparation
+STU011,Vihaan Joshi,AIML,3,Male,73.0,10.7,84.9,88.1,82.2,67.6,51.0,17,3,Yes,Not Applicable
+STU012,Tara Kumar,AIML,3,Female,79.6,4.5,68.8,52.1,70.6,69.9,43.9,33,1,Yes,Not Applicable
+STU013,Aditya Verma,IT,2,Female,75.4,12.6,92.0,58.0,54.9,75.4,62.3,29,3,No,Not Applicable
+STU014,Nisha Reddy,EEE,4,Male,94.0,21.6,92.9,88.9,71.5,81.6,,94,2,Yes,Shortlisted
+STU015,Reyansh Naidu,ECE,2,Male,85.9,10.1,61.8,88.8,83.4,73.8,65.0,43,3,No,Not Applicable
+STU016,Myra Sharma,EEE,1,Male,82.1,14.6,59.5,74.9,46.7,85.1,81.1,52,2,No,Not Applicable
+STU017,Kiran Gupta,ECE,4,Female,,12.3,,83.2,,98.4,54.9,12,2,No,Preparing
+STU018,Aanya Mishra,CSE,1,Male,63.7,5.3,62.4,32.3,63.1,66.9,57.1,24,0,No,Not Applicable
+STU019,Dev Das,CSE,2,Male,78.8,14.9,68.1,69.1,71.8,80.9,72.5,62,3,No,Not Applicable
+STU020,Pooja Khan,CSE,3,Male,91.9,8.5,67.0,82.7,85.6,74.0,73.9,71,2,No,Not Applicable
+STU021,Rahul Singh,ECE,2,Female,90.5,8.3,85.7,69.0,39.4,87.3,65.4,29,1,No,Not Applicable
+STU022,Sneha Iyer,ECE,2,Male,78.0,15.2,77.5,52.2,73.3,74.2,46.2,42,2,No,Not Applicable
+STU023,Varun Rao,IT,3,Male,72.2,8.6,65.3,78.5,66.5,72.7,49.5,61,0,Yes,Not Applicable
+STU024,Keerthi Chowdhury,CSE,4,Male,63.4,10.3,,57.1,57.0,45.9,61.0,3,0,No,Needs Preparation
+STU025,Sai Patel,ECE,4,Female,72.3,8.0,78.6,54.4,67.2,32.3,49.1,2,0,Yes,Needs Preparation
+STU026,Harini Joshi,ECE,1,Male,65.2,6.9,71.9,73.2,40.3,88.9,60.7,14,0,No,Not Applicable
+STU027,Vikram Kumar,CSE,4,Female,94.2,3.6,52.5,40.6,81.6,78.5,63.6,35,3,No,Preparing
+STU028,Lavanya Verma,IT,2,Female,87.6,10.4,71.1,62.7,73.1,81.3,18.1,30,5,No,Not Applicable
+STU029,Manoj Reddy,ECE,4,Female,62.7,3.4,48.5,70.0,65.3,51.5,,27,0,No,Needs Preparation
+STU030,Sravya Naidu,CSE,2,Female,61.4,16.7,88.6,69.3,54.4,47.5,48.1,48,0,No,Not Applicable
+STU031,Aarav Reddy,CSE,4,Female,79.0,8.2,73.9,63.5,66.7,65.4,50.1,36,2,No,Needs Preparation
+STU032,Diya Naidu,AIML,4,Male,86.5,7.1,57.8,57.9,,65.0,46.1,41,1,No,Needs Preparation
+STU033,Kabir Sharma,EEE,4,Male,73.5,10.2,55.7,55.6,57.3,71.3,45.0,18,0,No,Needs Preparation
+STU034,Meera Gupta,IT,4,Male,58.9,11.5,74.2,76.9,66.3,67.8,47.2,26,0,No,Needs Preparation
+STU035,Ishaan Mishra,ECE,2,Male,,7.0,71.0,67.2,72.7,86.8,55.7,75,2,No,Not Applicable
+STU036,Ananya Das,AIML,3,Female,75.3,9.2,80.7,69.6,36.5,68.4,24.6,36,2,No,Not Applicable
+STU037,Rohan Khan,IT,4,Male,82.6,,49.9,32.6,56.1,67.2,81.7,24,2,Yes,Needs Preparation
+STU038,Sana Singh,ECE,1,Female,79.1,7.9,51.1,80.0,71.9,80.4,78.4,0,1,No,Not Applicable
+STU039,Arjun Iyer,AIML,3,Male,82.7,11.5,86.2,98.8,57.9,60.8,74.1,13,3,No,Not Applicable
+STU040,Ira Rao,CSE,2,Female,84.3,7.6,57.5,67.7,59.2,69.1,53.1,0,1,No,Not Applicable
+STU041,Vihaan Chowdhury,IT,2,Female,87.6,3.2,81.4,61.5,60.5,59.0,42.3,28,0,No,Not Applicable
+STU042,Tara Patel,CSE,3,Male,71.1,6.3,75.7,56.4,39.5,58.1,93.3,30,1,No,Not Applicable
+STU043,Aditya Joshi,CSE,3,Male,74.3,5.6,42.0,66.5,67.7,79.8,35.8,25,1,No,Not Applicable
+STU044,Nisha Kumar,IT,3,Female,69.0,6.4,58.3,55.3,43.0,79.4,78.7,49,1,No,Not Applicable
+STU045,Reyansh Verma,CSE,3,Male,64.8,9.0,63.1,50.4,65.6,70.8,58.8,0,0,No,Not Applicable
+STU046,Myra Reddy,ECE,3,Female,97.0,17.5,77.0,48.4,70.6,90.7,57.6,33,3,Yes,Not Applicable
+STU047,Kiran Naidu,IT,4,Male,62.1,,66.5,64.5,55.1,69.2,42.2,9,1,No,Needs Preparation
+STU048,Aanya Sharma,CSE,2,Male,84.2,9.2,63.3,64.4,,85.6,55.9,49,2,No,Not Applicable
+STU049,Dev Gupta,IT,2,Female,84.9,14.8,69.0,64.6,75.8,59.2,52.3,44,2,No,Not Applicable
+STU050,Pooja Mishra,IT,2,Female,77.8,5.9,70.1,57.1,67.7,60.0,28.4,0,1,No,Not Applicable
+STU051,Rahul Das,IT,4,Female,58.7,6.2,73.0,47.1,49.5,65.6,55.0,2,1,No,Needs Preparation
+STU052,Sneha Khan,ECE,3,Male,78.9,5.0,54.0,64.3,58.0,53.2,41.2,34,1,Yes,Not Applicable
+STU053,Varun Singh,ECE,2,Female,83.2,10.4,69.5,,54.9,62.7,75.3,45,2,No,Not Applicable
+STU054,Keerthi Iyer,ECE,4,Male,87.8,10.6,60.9,59.5,39.1,49.7,51.3,43,1,No,Needs Preparation
+STU055,Sai Rao,ECE,4,Male,67.1,9.4,45.6,56.7,72.4,72.1,55.5,9,1,No,Needs Preparation
+STU056,Harini Chowdhury,IT,4,Female,45.8,1.0,55.1,22.5,,47.4,37.1,0,0,No,Needs Preparation
+STU057,Vikram Patel,IT,1,Female,80.3,7.8,70.6,46.5,50.3,68.6,49.6,10,2,No,Not Applicable
+STU058,Lavanya Joshi,ECE,2,Female,73.8,10.7,75.8,59.5,70.2,75.1,59.6,59,3,No,Not Applicable
+STU059,Manoj Kumar,CSE,4,Male,70.9,7.2,69.2,60.8,46.8,67.7,64.7,59,2,No,Preparing
+STU060,Sravya Verma,EEE,4,Male,90.6,9.7,80.9,71.4,72.3,69.8,96.6,49,2,No,Preparing
+STU061,Aarav Kumar,ECE,2,Male,80.3,6.2,75.9,57.4,49.2,67.4,36.6,46,0,No,Not Applicable
+STU062,Diya Verma,CSE,3,Male,49.2,3.6,79.1,62.7,45.7,71.3,46.2,55,2,No,Not Applicable
+STU063,Kabir Reddy,ECE,2,Male,77.4,12.2,71.6,65.5,59.9,87.4,59.4,72,1,No,Not Applicable
+STU064,Meera Naidu,CSE,3,Male,67.9,8.1,70.1,30.4,50.3,53.7,38.5,62,1,No,Not Applicable
+STU065,Ishaan Sharma,AIML,1,Female,66.4,1.0,43.9,47.3,52.5,56.9,20.1,0,0,No,Not Applicable
+STU066,Ananya Gupta,AIML,2,Male,100.0,9.6,71.3,61.2,89.0,58.3,43.3,35,1,No,Not Applicable
+STU067,Rohan Mishra,CSE,2,Male,88.9,5.3,70.2,55.4,66.0,79.1,48.8,41,0,No,Not Applicable
+STU068,Sana Das,ECE,4,Female,96.4,3.6,78.6,64.7,77.8,52.6,61.2,47,2,Yes,Preparing
+STU069,Arjun Khan,IT,3,Female,82.7,15.0,78.7,85.4,64.6,77.8,74.3,28,2,No,Not Applicable
+STU070,Ira Singh,CSE,2,Female,74.9,12.3,80.3,69.7,64.2,66.3,42.9,37,1,No,Not Applicable
+STU071,Vihaan Iyer,IT,3,Male,77.7,14.1,82.2,80.5,69.7,65.1,52.1,66,1,Yes,Not Applicable
+STU072,Tara Rao,ECE,3,Female,98.3,12.9,72.8,88.2,73.1,85.1,86.7,53,4,Yes,Not Applicable
+STU073,Aditya Chowdhury,EEE,3,Male,81.6,1.0,50.4,49.9,58.1,68.1,60.6,31,0,No,Not Applicable
+STU074,Nisha Patel,AIML,3,Male,63.8,11.9,77.6,77.4,47.4,57.3,36.8,43,2,Yes,Not Applicable
+STU075,Reyansh Joshi,AIML,3,Male,86.4,5.1,75.2,69.6,88.8,74.0,72.4,13,0,Yes,Not Applicable
+STU076,Myra Kumar,IT,2,Female,79.6,7.7,56.7,44.5,38.0,65.9,42.1,28,0,No,Not Applicable
+STU077,Kiran Verma,CSE,3,Male,97.9,13.1,97.4,77.6,72.5,68.6,57.6,64,5,No,Not Applicable
+STU078,Aanya Reddy,AIML,4,Male,100.0,3.7,61.2,62.2,70.5,47.2,64.3,15,0,No,Needs Preparation
+STU079,Dev Naidu,CSE,3,Male,78.0,,38.0,76.4,47.6,73.1,65.7,0,1,Yes,Not Applicable
+STU080,Pooja Sharma,CSE,4,Female,81.4,13.7,59.6,62.3,78.7,76.9,22.8,67,4,No,Needs Preparation
+STU081,Rahul Gupta,CSE,1,Male,,11.8,57.6,92.6,48.8,78.6,79.2,33,2,No,Not Applicable
+STU082,Sneha Mishra,IT,2,Male,69.3,6.2,75.9,70.8,48.3,58.1,45.6,0,2,No,Not Applicable
+STU083,Varun Das,ECE,4,Female,64.3,1.3,68.3,33.3,25.8,78.7,45.2,40,0,No,Needs Preparation
+STU084,Keerthi Khan,CSE,3,Female,86.8,13.4,72.5,55.1,79.8,100.0,56.2,33,1,No,Not Applicable
+STU085,Sai Singh,CSE,3,Female,78.0,4.7,27.8,62.6,37.0,62.1,62.4,34,0,No,Not Applicable
+STU086,Harini Iyer,IT,2,Female,70.7,5.6,43.1,,47.9,69.7,70.4,20,0,No,Not Applicable
+STU087,Vikram Rao,ECE,2,Female,80.6,,58.5,65.3,67.9,53.4,55.9,21,1,No,Not Applicable
+STU088,Lavanya Chowdhury,IT,3,Female,72.1,2.3,42.2,79.9,64.4,55.5,65.7,38,0,Yes,Not Applicable
+STU089,Manoj Patel,IT,2,Male,92.5,6.8,77.2,60.5,76.2,87.3,88.2,34,0,No,Not Applicable
+STU090,Sravya Joshi,AIML,3,Male,95.7,14.9,80.5,96.2,82.3,100.0,71.8,64,4,Yes,Not Applicable
+STU091,Aarav Patel,AIML,4,Female,91.1,10.9,72.5,88.6,80.1,68.8,49.4,67,2,No,Preparing
+STU092,Diya Joshi,CSE,4,Male,86.1,1.0,66.4,64.4,55.6,59.6,65.4,18,2,Yes,Needs Preparation
+STU093,Kabir Kumar,AIML,4,Male,65.0,9.5,53.8,63.0,59.6,55.1,66.1,41,3,No,Needs Preparation
+STU094,Meera Verma,EEE,3,Female,84.4,11.7,61.5,73.5,77.7,64.3,62.0,52,0,Yes,Not Applicable
+STU095,Ishaan Reddy,IT,2,Female,99.0,13.8,47.6,73.8,75.2,69.9,57.9,12,0,No,Not Applicable
+STU096,Ananya Naidu,IT,1,Female,,18.8,74.4,51.0,80.7,56.8,96.7,67,4,No,Not Applicable
+STU097,Rohan Sharma,IT,3,Female,100.0,12.8,82.9,72.8,59.7,65.6,64.6,69,1,No,Not Applicable
+STU098,Sana Gupta,AIML,1,Female,78.9,7.1,56.1,36.2,40.7,73.3,36.0,46,0,No,Not Applicable
+STU099,Arjun Mishra,CSE,1,Male,44.5,2.7,45.6,44.7,31.0,53.8,5.0,0,0,No,Not Applicable
+STU100,Ira Das,IT,2,Male,85.2,9.5,55.5,62.0,55.4,57.7,69.5,14,0,No,Not Applicable
+STU101,Vihaan Khan,EEE,4,Male,69.8,8.8,70.6,41.9,61.2,53.5,77.2,90,1,Yes,Preparing
+STU102,Tara Singh,CSE,2,Male,83.6,11.2,39.9,50.6,47.1,81.2,42.2,20,2,No,Not Applicable
+STU103,Aditya Iyer,IT,1,Female,70.5,10.9,49.0,55.6,55.9,51.6,61.4,11,0,No,Not Applicable
+STU104,Nisha Rao,ECE,4,Male,77.3,5.4,57.2,91.5,69.6,64.1,50.6,40,0,No,Needs Preparation
+STU105,Reyansh Chowdhury,EEE,3,Male,82.8,17.3,65.4,50.9,79.3,81.7,63.0,35,2,No,Not Applicable
+STU106,Myra Patel,CSE,4,Male,86.1,12.7,74.5,70.9,57.6,76.5,53.7,51,4,Yes,Preparing
+STU107,Kiran Joshi,IT,2,Male,85.6,14.3,75.3,62.7,78.1,77.1,68.1,30,0,No,Not Applicable
+STU108,Aanya Kumar,AIML,4,Male,49.5,1.0,51.5,45.0,31.2,59.7,53.2,0,0,No,Needs Preparation
+STU109,Dev Verma,IT,4,Female,56.7,3.7,68.8,66.3,43.0,47.5,36.8,0,0,No,Needs Preparation
+STU110,Pooja Reddy,CSE,3,Male,98.9,,95.2,79.3,72.4,65.7,59.2,68,0,No,Not Applicable
+STU111,Rahul Naidu,IT,4,Female,99.4,12.9,79.6,74.8,56.7,64.5,47.4,43,3,Yes,Preparing
+STU112,Sneha Sharma,CSE,3,Female,87.4,14.8,88.3,76.9,56.0,36.8,,67,2,Yes,Not Applicable
+STU113,Varun Gupta,IT,3,Male,84.3,12.0,85.5,70.5,64.2,60.6,42.9,25,1,No,Not Applicable
+STU114,Keerthi Mishra,CSE,4,Female,84.0,6.9,67.7,33.6,45.4,63.4,63.2,30,2,No,Needs Preparation
+STU115,Sai Das,CSE,3,Female,68.3,9.4,51.8,71.4,64.9,67.0,40.7,21,1,Yes,Not Applicable
+STU116,Harini Khan,CSE,2,Male,54.6,7.5,71.5,57.3,55.0,60.8,18.3,0,2,No,Not Applicable
+STU117,Vikram Singh,CSE,3,Female,66.3,1.0,42.8,59.5,60.0,61.8,37.1,0,3,No,Not Applicable
+STU118,Lavanya Iyer,IT,1,Male,53.1,4.0,80.5,68.1,66.0,64.7,52.3,3,1,No,Not Applicable
+STU119,Manoj Rao,CSE,4,Female,77.5,7.5,88.6,71.2,64.7,87.1,74.9,71,2,Yes,Preparing
+STU120,Sravya Chowdhury,ECE,3,Male,70.8,12.8,65.9,78.4,59.0,72.1,74.7,20,1,Yes,Not Applicable
+STU121,Aarav Rao,IT,1,Male,86.6,12.7,67.0,61.3,86.1,85.5,75.7,43,4,No,Not Applicable
+STU122,Diya Chowdhury,AIML,4,Female,75.2,12.7,61.7,73.4,67.1,61.8,23.4,64,0,No,Needs Preparation
+STU123,Kabir Patel,ECE,4,Male,87.5,9.9,70.0,66.9,52.6,73.3,68.7,29,1,Yes,Preparing
+STU124,Meera Joshi,CSE,4,Male,86.7,17.3,95.9,75.7,74.6,79.0,49.1,70,2,No,Preparing
+STU125,Ishaan Kumar,CSE,3,Male,62.5,14.1,46.0,76.5,48.8,60.5,41.1,0,0,No,Not Applicable
+STU126,Ananya Verma,CSE,3,Male,71.8,11.2,69.9,,21.0,41.9,76.8,2,0,No,Not Applicable
+STU127,Rohan Reddy,IT,1,Male,100.0,10.5,37.9,52.6,45.4,48.4,68.4,35,2,No,Not Applicable
+STU128,Sana Naidu,EEE,1,Female,82.7,12.6,80.8,47.3,56.2,72.0,40.9,2,1,No,Not Applicable
+STU129,Arjun Sharma,ECE,2,Male,77.7,14.2,82.4,75.3,67.8,76.6,68.8,68,0,No,Not Applicable
+STU130,Ira Gupta,IT,3,Female,77.0,5.3,66.6,76.5,38.4,62.5,66.8,29,2,No,Not Applicable
+STU131,Vihaan Mishra,AIML,4,Female,100.0,10.3,76.2,52.5,65.0,65.6,66.1,43,4,Yes,Preparing
+STU132,Tara Das,IT,2,Female,76.7,8.2,,65.0,65.2,65.9,50.8,22,0,No,Not Applicable
+STU133,Aditya Khan,EEE,1,Female,94.5,15.6,75.4,35.5,49.1,76.5,45.0,54,3,No,Not Applicable
+STU134,Nisha Singh,AIML,4,Male,94.4,8.7,92.7,60.8,69.7,92.8,71.3,43,1,No,Preparing
+STU135,Reyansh Iyer,CSE,4,Female,94.0,12.3,49.9,74.4,36.9,69.7,72.2,60,1,No,Needs Preparation
+STU136,Myra Rao,IT,4,Female,94.5,7.2,62.1,63.3,73.6,68.9,52.0,59,1,No,Needs Preparation
+STU137,Kiran Chowdhury,IT,4,Male,76.0,2.7,45.3,44.6,50.0,67.1,22.0,51,2,Yes,Needs Preparation
+STU138,Aanya Patel,AIML,4,Male,89.0,16.6,87.3,70.4,52.0,88.5,96.6,48,4,No,Shortlisted
+STU139,Dev Joshi,ECE,3,Female,,9.8,,84.7,83.5,99.8,55.3,52,3,No,Not Applicable
+STU140,Pooja Kumar,IT,4,Male,74.5,4.3,90.6,79.5,64.3,70.5,58.6,4,0,No,Needs Preparation
+STU141,Rahul Verma,IT,3,Female,86.9,17.3,72.1,88.2,78.4,52.7,49.2,53,2,No,Not Applicable
+STU142,Sneha Reddy,ECE,2,Male,58.9,5.8,73.1,66.4,59.9,62.3,38.2,5,0,No,Not Applicable
+STU143,Varun Naidu,CSE,4,Female,77.2,9.2,56.2,70.4,67.5,54.3,73.0,46,2,No,Needs Preparation
+STU144,Keerthi Sharma,ECE,3,Female,69.3,4.5,60.0,69.6,49.6,50.0,43.9,11,0,Yes,Not Applicable
+STU145,Sai Gupta,AIML,4,Male,85.7,12.7,80.2,55.0,72.2,92.7,75.3,42,1,No,Preparing
+STU146,Harini Mishra,CSE,3,Male,99.9,16.1,82.2,73.2,78.6,78.1,93.6,83,3,Yes,Not Applicable
+STU147,Vikram Das,CSE,1,Male,98.0,13.9,76.0,92.1,61.9,66.3,62.1,43,0,No,Not Applicable
+STU148,Lavanya Khan,ECE,2,Female,83.9,15.0,91.5,81.2,63.8,87.6,,33,0,No,Not Applicable
+STU149,Manoj Singh,CSE,3,Male,68.4,5.0,75.0,70.1,38.8,63.9,62.4,9,0,No,Not Applicable
+STU150,Sravya Iyer,CSE,4,Female,70.9,2.1,77.0,70.5,63.9,55.9,79.7,30,0,Yes,Needs Preparation
